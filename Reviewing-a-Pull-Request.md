@@ -1,16 +1,5 @@
 > Tips will be presented in blockquotes
 
-## Quick nav
-
-1. [What a good Pull Request will generally look like](#what-a-good-pull-request-will-generally-look-like)
-2. [Auto-resolving issues](#auto-resolving-issues)
-3. [Failure points](#failure-points)
-   1. [The Pull Request's title and description are too vague](#the-pull-requests-title-and-description-are-too-vague)
-   2. [The Pull Request does not follow that project's contributing guidelines](#the-pull-request-does-not-follow-that-projects-contributing-guidelines)
-   3. [The Pull Request's file changes appear to be incorrect or invalid](#the-pull-requests-file-changes-appear-to-be-incorrect-or-invalid)
-   4. [The Pull Request has changes that do not belong in this pull request](#the-pull-request-has-changes-that-do-not-belong-in-this-pull-request)
-   5. [The Pull Request is frivolous/spammy](#the-pull-request-is-frivolousspammy)
-
 ***
 
 
