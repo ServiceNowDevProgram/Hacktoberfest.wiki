@@ -1,5 +1,7 @@
 # Common responses
 
+*Pro-tip: triple click on a template to automatically select the whole paragraph when you're copying to your clipboard*
+
 ## Vague Title and Description
 
 > Thank you for your contribution. However, the title and description of this Pull Request are too vague and do not provide sufficient context or clarity regarding the changes made. Please update the title and description with more detailed and specific information about the modifications, the reason behind them, and their expected impact. This will help in better understanding and reviewing your contribution effectively. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
