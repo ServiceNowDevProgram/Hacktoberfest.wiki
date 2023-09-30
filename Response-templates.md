@@ -1,3 +1,9 @@
+# Common responses
+
+## Vague Title and Description
+
+> Thank you for your contribution. However, the title and description of this Pull Request are too vague and do not provide sufficient context or clarity regarding the changes made. Please update the title and description with more detailed and specific information about the modifications, the reason behind them, and their expected impact. This will help in better understanding and reviewing your contribution effectively. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
+
 ## Irrelevant Contribution
 
 > Thank you for your contribution. However, this submission is not relevant to this repository. We encourage contributors to review the project's objectives and guidelines (see the README.md and CONTRIBUTING.md files) before submitting pull requests. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
@@ -17,3 +23,13 @@
 ## Missing Attribution or Copying from Community
 
 > This pull request seems to be copied from a community answer without proper attribution. Contributions should be original, and any referenced work should be properly attributed. Please correct this and ensure the pull request content aligns with the title and description before resubmitting. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
+
+# Less common responses
+
+## Incomplete Contribution
+
+> Thank you for your submission. However, it appears that this pull request is incomplete. It lacks [specify missing elements, documentation, etc.]. Please complete your contribution by adding the necessary elements and resubmit or update this pull request for further review. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
+
+## Breaking changes
+
+> Thank you for your contribution. This Pull Request contains changes that seem to be breaking or altering the existing functionality [mention specific functionality if possible]. Please provide a thorough justification for these changes, including the reasons and the impact. Also, consider discussing breaking changes in an issue before submitting a pull request to ensure alignment with the project’s goals and avoid potential conflicts. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
