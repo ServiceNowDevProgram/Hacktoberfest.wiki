@@ -22,6 +22,12 @@
 
 > It appears that this contribution is a duplicate or resembles spam, potentially aiming to game the Hacktoberfest event. As a reminder, submissions marked as spam may lead to account restrictions or disqualifications. Please ensure to make unique and meaningful contributions, and refrain from spamming or duplicating submissions. Closing this as spam.
 
+## Incorrect or Invalid File Changes
+
+> Thank you for your contribution. However, it seems that the file changes in this Pull Request are incorrect or invalid. Please review the files you have changed/added and ensure that all modifications are correct, valid, and align with the project’s goals and guidelines. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one. *provide why it's incorrect*
+
+We appreciate your understanding and cooperation in maintaining the quality and integrity of this project.
+
 ## Missing Attribution or Copying from Community
 
 > This pull request seems to be copied from a community answer without proper attribution. Contributions should be original, and any referenced work should be properly attributed. Please correct this and ensure the pull request content aligns with the title and description before resubmitting. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
