@@ -8,7 +8,7 @@
 1. Open a Pull Request
 2. Under `Assignees` click on `assign yourself`
 
-![image](https://github.com/ServiceNowDevProgram/Hacktoberfest/assets/31702109/fe8800dc-96e7-421c-87bf-37cd7da16352)
+> ![image](https://github.com/ServiceNowDevProgram/Hacktoberfest/assets/31702109/fe8800dc-96e7-421c-87bf-37cd7da16352)
 
 3. Read the PR's title and description
 
