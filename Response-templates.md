@@ -26,11 +26,11 @@
 
 > Thank you for your contribution. However, it seems that the file changes in this Pull Request are incorrect or invalid. Please review the files you have changed/added and ensure that all modifications are correct, valid, and align with the project’s goals and guidelines. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one. [Provide why it's incorrect]
 
+# Less common responses
+
 ## Missing Attribution or Copying from Community
 
 > This pull request seems to be copied from a community answer without proper attribution. Contributions should be original, and any referenced work should be properly attributed. Please correct this and ensure the pull request content aligns with the title and description before resubmitting. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one.
-
-# Less common responses
 
 ## Incomplete Contribution
 
