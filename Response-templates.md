@@ -24,9 +24,7 @@
 
 ## Incorrect or Invalid File Changes
 
-> Thank you for your contribution. However, it seems that the file changes in this Pull Request are incorrect or invalid. Please review the files you have changed/added and ensure that all modifications are correct, valid, and align with the project’s goals and guidelines. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one. *provide why it's incorrect*
-
-We appreciate your understanding and cooperation in maintaining the quality and integrity of this project.
+> Thank you for your contribution. However, it seems that the file changes in this Pull Request are incorrect or invalid. Please review the files you have changed/added and ensure that all modifications are correct, valid, and align with the project’s goals and guidelines. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one. [Provide why it's incorrect]
 
 ## Missing Attribution or Copying from Community
 
