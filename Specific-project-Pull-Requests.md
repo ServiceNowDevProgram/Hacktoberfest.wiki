@@ -51,3 +51,18 @@ should end up like this:
 ![image](https://github.com/ServiceNowDevProgram/Hacktoberfest/assets/31702109/8805446f-edd7-4245-9ee4-9496fcce8820)
 
 5. Proceed to merge the PR as normal
+
+# ServiceNow App changes
+
+* SNDevs Slacker Bot
+* SNDevs Points Thing
+* Menu Generating Operations Program Widget Custom Component
+* Menu Generating Operations Program Widget Experience Page
+* Plants App
+* Instance Scan Checks
+
+When a repo with ServiceNow generated app gets updated from within ServiceNow, it's often almost impossible to understand the changes being made from simply reading the code in GitHub.
+
+This event is more about participation and less about combing through the details, so our official stance for reviewers is:
+
+It’s important that the content doesn’t look like spam. After a quick look, everything seems to be legit, as all the entries have valid comments. I haven’t reviewed every single one of them yet, but I’m mainly checking if it looks like spam and if it’s related to the topic it says it is. If it meets these criteria, it's good to go.
