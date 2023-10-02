@@ -54,6 +54,8 @@ should end up like this:
 
 # ServiceNow App changes
 
+This is primarily for the following repos:
+
 * SNDevs Slacker Bot
 * SNDevs Points Thing
 * Menu Generating Operations Program Widget Custom Component
