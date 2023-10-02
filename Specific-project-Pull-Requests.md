@@ -63,7 +63,7 @@ This is primarily for the following repos:
 * Plants App
 * Instance Scan Checks
 
-When a repo with ServiceNow generated app gets updated from within ServiceNow, it's often almost impossible to understand the changes being made from simply reading the code in GitHub.
+When a repo with a ServiceNow generated app gets updated from within ServiceNow, it's often almost impossible to understand the changes being made from simply reading the code in GitHub.
 
 This event is more about participation and less about combing through the details, so our official stance for reviewers is:
 
