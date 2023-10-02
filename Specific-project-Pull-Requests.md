@@ -5,6 +5,7 @@ This is primarily for the following repos:
 - Next Experience Recipes App (Deprecated)
 - Next Experience Fleet Management App (Deprecated)
 - Plants App
+- Points Thing
 
 In the above repos, it was encouraged that contribution could be as simple as adding a metadata record to the app to "help fill the database". Here's a quick way to recognize if the PR is valid without having to pull the entire app into an instance, and how to deal with the checksum conflict.
 
