@@ -1,4 +1,4 @@
-## Metadata additions
+# Metadata additions
 
 This is primarily for the following repos:
 
@@ -8,7 +8,7 @@ This is primarily for the following repos:
 
 In the above repos, it was encouraged that contribution could be as simple as adding a metadata record to the app to "help fill the database". Here's a quick way to recognize if the PR is valid without having to pull the entire app into an instance, and how to deal with the checksum conflict.
 
-### Recognizing the files
+## Recognizing the files
 
 If it looks like one metadata link file and one checksum file, it's likely good to go:
 
@@ -22,7 +22,7 @@ That's it! We're good to merge, since a data record can't break the app (usually
 
 Go ahead and merge the PR
 
-### Checksum conflict
+## Checksum conflict
 
 > ![image](https://github.com/ServiceNowDevProgram/Hacktoberfest/assets/31702109/0e5e6026-72e1-469a-9be1-33f24e25383b)
 
