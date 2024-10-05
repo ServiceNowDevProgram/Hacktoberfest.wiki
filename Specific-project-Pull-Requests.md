@@ -68,3 +68,23 @@ When a repo with a ServiceNow generated app gets updated from within ServiceNow,
 This event is more about participation and less about combing through the details, so our official stance for reviewers is:
 
 It’s important that the content doesn’t look like spam. After a quick look, everything seems to be legit, as all the entries have valid comments. I haven’t reviewed every single one of them yet, but I’m mainly checking if it looks like spam and if it’s related to the topic it says it is. If it meets these criteria, it's good to go.
+
+# Accepting PRs without merging
+
+This is primarily for the following repo(s):
+
+* [UI Builder Conference Notes App](https://github.com/ServiceNowDevProgram/UI-Builder-Conference-Notes-App)
+
+When a repo has a dedicated list of stories to deliver that include items with minimal repeatability, we need to implement a process that allows developers to learn without blocking others from learning. Thankfully, Hacktoberfest has 3 systems for validly accepting a PR:
+
+1. Performing a review and approving the contents of the PR
+2. Assigning the `hacktoberfest-accepted` tag
+3. Merging the PR
+
+As such, with items where merging is not an option but the PR is a quality submission, the SOP is:
+
+1. Assign the story to yourself
+2. Start reviewing the submission (from the `Files Changed` tab of a PR on web)
+3. Add feedback and mark the review as Approved. There is a template provided in the template page of the wiki
+4. Apply the `hacktoberfest-accepted` tag/label to the PR
+5. Close the PR without merging
