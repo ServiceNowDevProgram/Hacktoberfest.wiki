@@ -50,6 +50,14 @@ It appears that this contribution is a duplicate or resembles spam, potentially 
 Thank you for your contribution. However, it seems that the file changes in this Pull Request are incorrect or invalid. Please review the files you have changed/added and ensure that all modifications are correct, valid, and align with the project’s goals and guidelines. Closing this for now. Once you make additional changes, feel free to re-open this Pull Request or create a new one. [Provide why it's incorrect]
 ```
 
+## Accepted Contribution that will not be merged
+
+> Thank you for your contribution. Your story completion has been reviewed and approved. In order to reduce the duplication of items built outside UI Builder, this PR will not be merged. Your submission will still be counted by DigitalOcean. [Optional to encourage UI Builder contribution: In addition to the non-UI Builder stories, we highly recommend engaging with and delivering variants in this experience to develop this skill.] I will now close this PR. If you encounter issues with the inclusion of this PR in your Hacktoberfest completions, feel free to re-open this Pull Request.
+
+```
+Thank you for your contribution. Your story completion has been reviewed and approved. In order to reduce the duplication of items built outside UI Builder, this PR will not be merged. Your submission will still be counted by DigitalOcean. [Optional to encourage UI Builder contribution: In addition to the non-UI Builder stories, we highly recommend engaging with and delivering variants in this experience to develop this skill.] I will now close this PR. If you encounter issues with the inclusion of this PR in your Hacktoberfest completions, feel free to re-open this Pull Request.
+```
+
 # Less common responses
 
 ## Missing Attribution or Copying from Community
